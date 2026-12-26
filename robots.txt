@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://azaniashuttlebrokers.co.za/sitemap.xml
